@@ -1,5 +1,5 @@
 ---
-name: quasar-admin-theme
+name: admin-theme
 description: 客製化 Hatchlane Admin 專案的主題配色、登入頁、側欄、表面與明暗模式。使用者要求品牌色、深色主題或整體視覺風格調整時使用。
 ---
 
@@ -30,4 +30,4 @@ description: 客製化 Hatchlane Admin 專案的主題配色、登入頁、側�
 
 ## 範例需求
 
-> 使用 `$quasar-admin-theme` 把主色改成墨綠，側欄維持深色但不要藍調，登入頁漸層跟著調整；不需要執行時切換。
+> 使用 `$admin-theme` 把主色改成墨綠，側欄維持深色但不要藍調，登入頁漸層跟著調整；不需要執行時切換。

@@ -1,5 +1,5 @@
 ---
-name: quasar-admin-crud
+name: admin-crud
 description: 在 Hatchlane Admin 專案建立或修改管理後台 CRUD 模組，包含列表、表單、資料層、路由、多層選單與麵包屑。適用於商品、訂單、使用者等資料管理頁面。
 ---
 

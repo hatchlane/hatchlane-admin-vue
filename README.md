@@ -15,7 +15,7 @@ npm run dev
 
 ## 快速生成新模組
 
-把需求交給 AI 編碼助手，並指定使用 [`$quasar-admin-crud`](.agents/skills/quasar-admin-crud/SKILL.md)。請至少提供：模組名稱、路由、欄位型別、必填規則、搜尋／篩選條件及資料來源。Skill 內有可直接複製的訂單管理提示詞；[AGENTS.md](AGENTS.md) 保留整個專案的共通規則。
+把需求交給 AI 編碼助手，並指定使用 [`$admin-crud`](.agents/skills/admin-crud/SKILL.md)。請至少提供：模組名稱、路由、欄位型別、必填規則、搜尋／篩選條件及資料來源。Skill 內有可直接複製的訂單管理提示詞；[AGENTS.md](AGENTS.md) 保留整個專案的共通規則。
 
 商品管理是完整範例：`src/views/products/ProductList.vue` 處理列表和表單，`src/views/products/productRepository.ts` 處理資料。範例資料保存在瀏覽器 localStorage；接上後端時替換資料層即可。路由在 `src/router/index.ts`，選單在 `src/config/navigation.ts`。選單可用 `children` 巢狀建立多層分類，當前頁的上層分類會自動展開；`src/components/AdminBreadcrumbs.vue` 會依選單層級顯示麵包屑。
 
@@ -27,7 +27,7 @@ npm run dev
 
 ## 主題客製化
 
-主題變數集中在 `src/theme.css`。要調整品牌色、側欄、登入頁或明暗模式，可讓 AI 使用 [`$quasar-admin-theme`](.agents/skills/quasar-admin-theme/SKILL.md)。登入頁和後台頂欄可切換整站明暗模式；偏好儲存在本機，跨頁面保持一致。
+主題變數集中在 `src/theme.css`。要調整品牌色、側欄、登入頁或明暗模式，可讓 AI 使用 [`$admin-theme`](.agents/skills/admin-theme/SKILL.md)。登入頁和後台頂欄可切換整站明暗模式；偏好儲存在本機，跨頁面保持一致。
 
 ## 登入頁
 
